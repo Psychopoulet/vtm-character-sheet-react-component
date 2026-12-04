@@ -1,0 +1,75 @@
+@use "../styles/variables" as *;
+
+$color-blood-highlight: #5a1518;
+$color-blood-deep: #2a080a;
+
+.wrap {
+  border: 1px solid $color-border;
+  padding: 0.75rem 1rem;
+  background: $color-surface-panel;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.65rem;
+}
+
+.title {
+  margin: 0;
+  font-size: $font-size-subtitle;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $color-text;
+}
+
+.values {
+  margin: 0;
+  font-size: $font-size-body;
+  font-variant-numeric: tabular-nums;
+  color: $color-text;
+}
+
+.current {
+  font-weight: 700;
+}
+
+.sep {
+  margin: 0 0.15rem;
+  opacity: 0.55;
+}
+
+.max {
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  gap: 0.35rem;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+}
+
+.cellFilled,
+.cellEmpty {
+  aspect-ratio: 1;
+  max-width: 1.1rem;
+  max-height: 1.1rem;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.cellFilled {
+  background: radial-gradient(circle at 35% 30%, $color-blood-highlight, $color-blood-deep);
+  border: none;
+}
+
+.cellEmpty {
+  background: transparent;
+  border: 1px solid $color-border;
+}

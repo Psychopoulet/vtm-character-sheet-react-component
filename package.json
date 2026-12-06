@@ -35,7 +35,6 @@
     "check-requires": "bunx used-deps-analyzer ./package.json ./public/src --no-dev",
     "check-updates": "bunx check-version-modules --no-fail-at-major --fail-at-minor --fail-at-patch",
     "unit-tests": "echo 'not unit tests here'",
-    "unit-tests-local": "echo 'not unit tests here'",
 
     "tests": "bun run lint && bun run check-node-engine && bun run check-requires && bun run check-updates && bun run build && bun run unit-tests"
 
